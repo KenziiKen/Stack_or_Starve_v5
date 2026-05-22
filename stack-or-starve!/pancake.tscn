@@ -1,0 +1,23 @@
+[gd_scene load_steps=5 format=3 uid="uid://da0y6qp4fqvqf"]
+
+[ext_resource type="Script" uid="uid://cmdmf7g7fy153" path="res://pancake_generation.gd" id="1_0ssyo"]
+[ext_resource type="Texture2D" uid="uid://chu53lcsbwfgv" path="res://pancake.png" id="1_k04bm"]
+[ext_resource type="Script" uid="uid://bk08fidwrvrlu" path="res://pancake.gd" id="2_6lwxe"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_k04bm"]
+radius = 42.43819
+
+[node name="pancake" type="Node2D"]
+script = ExtResource("1_0ssyo")
+
+[node name="Area2D" type="Area2D" parent="." groups=["pancake"]]
+script = ExtResource("2_6lwxe")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(2, -7)
+shape = SubResource("CircleShape2D_k04bm")
+
+[node name="pancake" type="Sprite2D" parent="Area2D"]
+texture = ExtResource("1_k04bm")
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]

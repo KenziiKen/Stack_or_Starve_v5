@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://iejjc45wfp1n"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_re8ck"]
+font_size = 41
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Label" type="Label" parent="."]
+offset_left = 35.0
+offset_top = 48.0
+offset_right = 364.0
+offset_bottom = 105.0
+text = "COIN COUNTER: "
+label_settings = SubResource("LabelSettings_re8ck")
+horizontal_alignment = 1
+vertical_alignment = 1
